@@ -1,0 +1,1 @@
+**Safron** is a versatile command-line interface (CLI) package manager designed to simplify the process of installing, updating, and managing software packages from various sources, including Git repositories and system package managers.
