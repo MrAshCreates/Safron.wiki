@@ -8,7 +8,7 @@ git clone https://github.com/MrAshCreates/Safron.git
 
 ## Building Safron
 
-### Reqiorements
+### Requirements
 * Operating System: Unix-like systems (Linux, macOS)
 * Compiler: C++20 compatible compiler (e.g., GCC 9+, Clang 10+)
 * Tools: CMake 3.10 or higher
